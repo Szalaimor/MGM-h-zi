@@ -1,0 +1,28 @@
+ <launch>
+   <include file="$(find-pkg-share gazebo_ros)/launch/gzserver.launch.py">
+        <arg name="world" value="$(find-pkg-share wot)/worlds/world.world"/>
+   </include>
+
+   <include file="$(find-pkg-share gazebo_ros)/launch/gzclient.launch.py">
+   </include>
+    
+   <include file = "$(find-pkg-share wot)/launch/robot.xml">
+      <arg name="namespace" value="tank1"/>  
+      <arg name="x_pose" value="-2.0"/>
+      <arg name="y_pose" value="0.0"/>
+   </include> 
+   
+   <include file = "$(find-pkg-share wot)/launch/robot.xml">
+      <arg name="namespace" value="tank2"/>  
+      <arg name="x_pose" value="2.0"/>
+      <arg name="y_pose" value="0.0"/>
+   </include>  
+
+    
+    <node pkg="wot" exec="wot_node" name="wot_node" output="screen">
+      <param name="map_frame" value="map"/>
+   </node>
+    
+   <node pkg="rviz2" exec="rviz2" name="rviz2" args="-d $(find-pkg-share wot)/rviz/wot.rviz"/>
+
+</launch>
