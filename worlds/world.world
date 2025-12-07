@@ -48,12 +48,23 @@
         <static>1</static>
         <pose>10 0 0 0 0</pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
-            <visual name="box_visual">
+            <collision name="box_visual">
                 <geometry>
                     <box><size>0.5 20 0.5</size></box>
                 </geometry>
                 <material>
                     <ambient>1 0 0 1</ambient> <!-- piros -->
+                </material>
+            </collision>
+            <visual name="box_visual">
+                <geometry>
+                    <box><size>0.5 20 0.5</size></box>
+                </geometry>
+                <material>
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -63,12 +74,23 @@
         <static>1</static>
         <pose>-10 0 0 0 0</pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
-            <visual name="box_visual">
+            <collision name="box_visual">
                 <geometry>
                     <box><size>0.5 20 0.5</size></box>
                 </geometry>
                 <material>
                     <ambient>1 0 0 1</ambient> <!-- piros -->
+                </material>
+            </collision>
+            <visual name="box_visual">
+                <geometry>
+                    <box><size>0.5 20 0.5</size></box>
+                </geometry>
+                <material>
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -78,12 +100,23 @@
         <static>1</static>
         <pose>0 10 0 0 0</pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
+            <collision name="box_visual">
+                <geometry>
+                    <box><size>20 0.5 0.5</size></box>
+                </geometry>
+                <material>
+                    <ambient>1 0 0 1</ambient> <!-- piros -->
+                </material>
+            </collision>
             <visual name="box_visual">
                 <geometry>
                     <box><size> 20 0.5 0.5</size></box>
                 </geometry>
                 <material>
-                    <ambient>1 0 0 1</ambient> <!-- piros -->
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -93,12 +126,23 @@
         <static>1</static>
         <pose> 0 -10 0 0 0  </pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
-            <visual name="box_visual">
+            <collision name="box_visual">
                 <geometry>
                     <box><size>20 0.5 0.5</size></box>
                 </geometry>
                 <material>
                     <ambient>1 0 0 1</ambient> <!-- piros -->
+                </material>
+            </collision>
+            <visual name="box_visual">
+                <geometry>
+                    <box><size>20 0.5 0.5</size></box>
+                </geometry>
+                <material>
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -108,12 +152,23 @@
         <static>1</static>
         <pose> 0 6 0 0 0  </pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
-            <visual name="box_visual">
+            <collision name="box_visual">
                 <geometry>
                     <box><size> 6 0.5 0.5</size></box>
                 </geometry>
                 <material>
                     <ambient>1 0 0 1</ambient> <!-- piros -->
+                </material>
+            </collision>
+            <visual name="box_visual">
+                <geometry>
+                    <box><size> 6 0.5 0.5</size></box>
+                </geometry>
+                <material>
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -123,12 +178,23 @@
         <static>1</static>
         <pose> 0 -6 0 0 0  </pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
-            <visual name="box_visual">
+            <collision name="box_visual">
                 <geometry>
                     <box><size> 6 0.5 0.5</size></box>
                 </geometry>
                 <material>
                     <ambient>1 0 0 1</ambient> <!-- piros -->
+                </material>
+            </collision>
+            <visual name="box_visual">
+                <geometry>
+                    <box><size> 6 0.5 0.5</size></box>
+                </geometry>
+                <material>
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -138,13 +204,24 @@
         <static>1</static>
         <pose> 6 4 0 0 0 0.7854 </pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
-            <visual name="box_visual">
-                <geometry>
-                    <box><size> 6 0.5 0.5</size></box>
-                </geometry>
-                <material>
-                    <ambient>1 0 0 1</ambient> <!-- piros -->
-                </material>
+           <collision name="box_visual">
+              <geometry>
+                  <box><size> 6 0.5 0.5</size></box>
+              </geometry>
+              <material>
+                  <ambient>1 0 0 1</ambient> <!-- piros -->
+              </material>
+            </collision>
+           <visual name="box_visual">
+              <geometry>
+                  <box><size> 6 0.5 0.5</size></box>
+              </geometry>
+              <material>
+                  <ambient>1 0 0 1</ambient>
+                  <diffuse>1 0 0 1</diffuse>
+                  <specular>0 0 0 1</specular>
+                  <emissive>0 0 0 1</emissive>
+              </material>
             </visual>
         </link>
     </model>
@@ -152,14 +229,25 @@
           <static>1</static>
           <pose> 6 -4 0 0 0 -0.7854 </pose> <!-- x y z roll pitch yaw -->
           <link name="box_link">
-              <visual name="box_visual">
-                  <geometry>
-                      <box><size> 6 0.5 0.5</size></box>
-                  </geometry>
-                  <material>
-                      <ambient>1 0 0 1</ambient> <!-- piros -->
-                  </material>
-              </visual>
+            <collision name="box_visual">
+                <geometry>
+                    <box><size> 6 0.5 0.5</size></box>
+                </geometry>
+                <material>
+                    <ambient>1 0 0 1</ambient> <!-- piros -->
+                </material>
+            </collision>
+            <visual name="box_visual">
+                <geometry>
+                    <box><size> 6 0.5 0.5</size></box>
+                </geometry>
+                <material>
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
+                </material>
+            </visual>
           </link>
       </model>
 
@@ -167,12 +255,23 @@
         <static>1</static>
         <pose> -6 4 0 0 0 -0.7854 </pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
-            <visual name="box_visual">
+            <collision name="box_visual">
                 <geometry>
                     <box><size> 6 0.5 0.5</size></box>
                 </geometry>
                 <material>
                     <ambient>1 0 0 1</ambient> <!-- piros -->
+                </material>
+            </collision>
+            <visual name="box_visual">
+                <geometry>
+                    <box><size> 6 0.5 0.5</size></box>
+                </geometry>
+                <material>
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -182,12 +281,23 @@
         <static>1</static>
         <pose> -6 -4 0 0 0 0.7854 </pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
-            <visual name="box_visual">
+            <collision name="box_visual">
                 <geometry>
                     <box><size> 6 0.5 0.5</size></box>
                 </geometry>
                 <material>
                     <ambient>1 0 0 1</ambient> <!-- piros -->
+                </material>
+            </collision>
+            <visual name="box_visual">
+                <geometry>
+                    <box><size> 6 0.5 0.5</size></box>
+                </geometry>
+                <material>
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -197,12 +307,23 @@
         <static>1</static>
         <pose>3 3 0.5 0 0 0</pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
+            <collision name="col">
+              <geometry>
+                <box><size>0.5 0.5 1</size></box>
+              </geometry>
+              <material>
+                    <ambient>1 0 0 1</ambient> <!-- zold -->
+              </material>
+            </collision>
             <visual name="box_visual">
                 <geometry>
                     <box><size>0.5 0.5 1</size></box>
                 </geometry>
                 <material>
-                    <ambient>1 0 0 1</ambient> <!-- zold -->
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -211,12 +332,23 @@
         <static>1</static>
         <pose>3 -3 0.5 0 0 0</pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
+            <collision name="col">
+              <geometry>
+                <box><size>0.5 0.5 1</size></box>
+              </geometry>
+              <material>
+                    <ambient>1 0 0 1</ambient> <!-- zold -->
+              </material>
+            </collision>
             <visual name="box_visual">
                 <geometry>
                     <box><size>0.5 0.5 1</size></box>
                 </geometry>
                 <material>
-                    <ambient>1 0 0 1</ambient> <!-- zold -->
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -225,12 +357,23 @@
         <static>1</static>
         <pose>-3 3 0.5 0 0 0</pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
+            <collision name="col">
+              <geometry>
+                <box><size>0.5 0.5 1</size></box>
+              </geometry>
+              <material>
+                    <ambient>1 0 0 1</ambient> <!-- zold -->
+              </material>
+            </collision>
             <visual name="box_visual">
                 <geometry>
                     <box><size>0.5 0.5 1</size></box>
                 </geometry>
                 <material>
-                    <ambient>1 0 0 1</ambient> <!-- zold -->
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -239,12 +382,23 @@
         <static>1</static>
         <pose>-3 -3 0.5 0 0 0</pose> <!-- x y z roll pitch yaw -->
         <link name="box_link">
+            <collision name="col">
+              <geometry>
+                <box><size>0.5 0.5 1</size></box>
+              </geometry>
+              <material>
+                    <ambient>1 0 0 1</ambient> <!-- zold -->
+              </material>
+            </collision>
             <visual name="box_visual">
                 <geometry>
                     <box><size>0.5 0.5 1</size></box>
                 </geometry>
                 <material>
-                    <ambient>1 0 0 1</ambient> <!-- zold -->
+                    <ambient>1 0 0 1</ambient>
+                    <diffuse>1 0 0 1</diffuse>
+                    <specular>0 0 0 1</specular>
+                    <emissive>0 0 0 1</emissive>
                 </material>
             </visual>
         </link>
@@ -272,8 +426,8 @@
             </cylinder>
           </geometry>
           <material>
-            <ambient>0.1 0.2 0.8 1</ambient>
-            <diffuse>0.1 0.2 0.8 1</diffuse>
+            <ambient> 1 1 0 1</ambient>
+            <diffuse>1 1 0 1</diffuse>
           </material>
         </visual>
       </link>
@@ -299,8 +453,8 @@
             </cylinder>
           </geometry>
           <material>
-            <ambient>0.1 0.2 0.8 1</ambient>
-            <diffuse>0.1 0.2 0.8 1</diffuse>
+            <ambient>1 1 0 1</ambient>
+            <diffuse>1 1 0 1</diffuse>
           </material>
         </visual>
       </link>
@@ -326,8 +480,8 @@
             </cylinder>
           </geometry>
           <material>
-            <ambient>0.1 0.2 0.8 1</ambient>
-            <diffuse>0.1 0.2 0.8 1</diffuse>
+            <ambient>1 1 0 1</ambient>
+            <diffuse>1 1 0 1</diffuse>
           </material>
         </visual>
       </link>
@@ -353,8 +507,8 @@
             </cylinder>
           </geometry>
           <material>
-            <ambient>0.1 0.2 0.8 1</ambient>
-            <diffuse>0.1 0.2 0.8 1</diffuse>
+            <ambient>0.1 0.7 0.1 1</ambient>
+            <diffuse>0.1 0.7 0.1 1</diffuse>
           </material>
         </visual>
       </link>
@@ -380,8 +534,8 @@
             </cylinder>
           </geometry>
           <material>
-            <ambient>0.1 0.2 0.8 1</ambient>
-            <diffuse>0.1 0.2 0.8 1</diffuse>
+            <ambient>0.1 0.7 0.1 1</ambient>
+            <diffuse>0.1 0.7 0.1 1</diffuse>
           </material>
         </visual>
       </link>
@@ -407,8 +561,8 @@
             </cylinder>
           </geometry>
           <material>
-            <ambient>0.1 0.2 0.8 1</ambient>
-            <diffuse>0.1 0.2 0.8 1</diffuse>
+            <ambient>0.1 0.7 0.1 1</ambient>
+            <diffuse>0.1 0.7 0.1 1</diffuse>
           </material>
         </visual>
       </link>
@@ -434,8 +588,8 @@
             </cylinder>
           </geometry>
           <material>
-            <ambient>0.1 0.2 0.8 1</ambient>
-            <diffuse>0.1 0.2 0.8 1</diffuse>
+            <ambient>0.1 0.7 0.1 1</ambient>
+            <diffuse>0.1 0.7 0.1 1</diffuse>
           </material>
         </visual>
       </link>

@@ -1,14 +1,19 @@
- <launch>
-   <arg name="namespace" default="tank1"/>  
-   <arg name="x_pose" default="-2.0"/>
-   <arg name="y_pose" default="0.0"/>
-   
-   <include file = "$(find-pkg-share gyak9)/launch/ns_robot.launch.py">
-      <arg name="namespace" value="$(var namespace)"/>  
-      <arg name="x_pose" value="$(var x_pose)"/>
-      <arg name="y_pose" value="$(var y_pose)"/>
-   </include> 
-      <node pkg="tf2_ros" exec="static_transform_publisher" name="map_to_robot1_odom" output="screen"
-        args="0.0 0.0 0.0 0.0 0.0 0.0 map $(var namespace)/odom"/>  
+<launch>
+  <arg name="namespace" default="tank1"/>
+  <arg name="x_pose" default="-2.0"/>
+  <arg name="y_pose" default="0.0"/>
 
+  <include file="$(find-pkg-share gyak9)/launch/ns_robot.launch.py">
+    <arg name="namespace" value="$(var namespace)"/>
+    <arg name="x_pose" value="$(var x_pose)"/>
+    <arg name="y_pose" value="$(var y_pose)"/>
+  </include>
+
+ 
+  <node pkg="tf2_ros"
+        exec="static_transform_publisher"
+        name="map_to_odom"
+        namespace="$(var namespace)"
+        output="screen"
+        args="0 0 0 0 0 0 map odom_$(var namespace)"/>
 </launch>

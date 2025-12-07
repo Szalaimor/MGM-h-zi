@@ -1,4 +1,5 @@
 from setuptools import find_packages, setup
+from glob import glob
 
 package_name = 'wot'
 
@@ -10,6 +11,13 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
+        ('share/' + package_name + '/launch', [
+            'launch/user_client.launch.py',
+            'launch/multi_robot.launch.py',
+            'launch/launch.xml',
+            'launch/robot.xml',
+        ]),
+        ('share/' + package_name + '/rviz', glob('rviz/*')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -24,7 +32,13 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'namespace_node = wot.namespace_node:main',
+            'name_space_node = wot.namespace_node:main',
+            'select_tank = wot.select_tank:main',
+            'tank_teleop = wot.tank_teleop:main',
+            'tank_de_and_respawner = wot.tank_de_and_respawner:main',
+            'shooting_node = wot.shooting_node:main',
+            'claim_tank_server = wot.claim_tank_server:main',
+            'score_node = wot.scorenode:main',
         ],
     },
 )

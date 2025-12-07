@@ -69,8 +69,8 @@ class WoTNode(Node):
             cloud_header.stamp = self.get_clock().now().to_msg()
             localCloud = pcl2.create_cloud_xyz32(cloud_header, points)
 
-            if self.tfBuffer.can_transform(self.map_frame, frame_id, rclpy.time.Time(), rclpy.duration.Duration(seconds=0.5)):
-                trans_base2map = self.tfBuffer.lookup_transform(self.map_frame, frame_id, rclpy.time.Time())
+            if self.tf_buffer.can_transform(self.map_frame, frame_id, rclpy.time.Time(), rclpy.duration.Duration(seconds=0.5)):
+                trans_base2map = self.tf_buffer.lookup_transform(self.map_frame, frame_id, rclpy.time.Time())
 
                 transformed_localCloud = do_transform_cloud(localCloud, trans_base2map)
 

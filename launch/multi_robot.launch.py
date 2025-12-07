@@ -1,9 +1,10 @@
 from launch import LaunchDescription
 from launch.actions import IncludeLaunchDescription, TimerAction, LogInfo
 from launch.launch_description_sources import PythonLaunchDescriptionSource, AnyLaunchDescriptionSource
-from launch_ros.actions import Node
+from launch_ros.actions import Node as RosNode
 from ament_index_python.packages import get_package_share_directory
 import os
+
 
 def generate_launch_description():
     gazebo_share = get_package_share_directory('gazebo_ros')
@@ -68,7 +69,7 @@ def generate_launch_description():
                 launch_arguments={'namespace': ns, 'x_pose': str(x), 'y_pose': str(y)}.items())
 
             # Minden robothoz külön static TF map -> <ns>/odom
-            tf =Node(
+            tf = RosNode(
                     package='tf2_ros',
                     executable='static_transform_publisher',
                     name=f'map_to_{ns}_odom',
@@ -79,14 +80,33 @@ def generate_launch_description():
                         'map', f'{ns}/odom'
                     ]
                 )
+            shot = RosNode(
+                    package='wot',
+                    executable='shooting_node',
+                    name=f'shooting_node_{ns}',
+                    namespace=ns,
+                    output='screen',
+                    parameters=[
+                        {'tank_count': 20},
+                        {'shooting_range': 3.0},
+                        {'hit_radius': 0.5},
+                        ],
+                )
+            score = RosNode(
+                    package='wot',
+                    executable='score_node',
+                    name=f'score_node_{ns}',
+                    namespace=ns,
+                    output='screen',
+                )
             
             actions.append(LogInfo(msg=f"Spawning {ns} at ({x}, {y})")) 
-            actions.append( TimerAction( period=base_delay + step_delay * (idx - 1), actions=[spawn, tf] ) )
+            actions.append( TimerAction( period=base_delay + step_delay * (idx - 1), actions=[spawn, tf, shot] ) )
           
 
 
     actions.append(
-        Node(
+        RosNode(
             package='wot',
             executable='wot_node',
             name='wot_node',
@@ -96,12 +116,21 @@ def generate_launch_description():
     )
 
     actions.append(
-        Node(
-            package='rviz2',
-            executable='rviz2',
-            name='rviz2',
-            arguments=['-d', rviz_config]
-        )
+        RosNode(
+            package = 'wot',
+            executable = 'claim_tank_server',
+            name = 'claim_tank_server',
+            output = 'screen',)
+    )
+
+    actions.append(
+                RosNode(
+                    package='wot',
+                    executable='score_node',
+                    name=f'score_node_{ns}',
+                    namespace=ns,
+                    output='screen',
+                )
     )
 
     return LaunchDescription(actions)
